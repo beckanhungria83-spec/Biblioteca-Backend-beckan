@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const AutoresController = require('../controllers/AutoresController');
+const controller = new AutoresController();
+
+router.get('/', controller.listar);
+router.post('/', controller.registrar);
+router.put('/:id', controller.actualizar);
+router.delete('/:id', controller.eliminar);
+
+module.exports = router;
